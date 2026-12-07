@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<!--
+    Anything you put in between the double-dash arrow symbols shown around
+    this block of text is designated a 'comment' intended for human coders
+    and ignored by the computer. The top "<!DOCTYPE html>" line of code 
+    declares that this text file is to be interpreted as HTML code.
+-->
+
+<html lang=en>
+<!--
+    This opening tag marks the start of the html code.  Everything below
+    until the </html> closing tag is part of this element. "lang" is an
+    attribute defining the language of the website. The value "en" 
+    indicates this site is written in English. We indent the content
+    inside an element to make it easier for people to read and understand.
+-->
+
+    <head>
+    <!--Code *about* the website, NOT displayed in the browser window.-->
+
+        <meta charset="UTF-8"> <!--Sets site to use standard characters.-->
+
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!-- Sizes your site to the visitor's screen size -->
+
+        <meta name="author" content="Nalani">
+        <!--
+            Some tags like "meta" are self-closing. They have "attributes" 
+            but no inner content and they don't need or use a closing tag.
+        -->
+
+        <title>Nalani's mystery's black box project</title>
+        <!--The 'title' is what's displayed in the browser tab.-->
+
+        <link rel="stylesheet" href="style.css">
+        <!--
+            HTML (HyperText Markup Language) code is for the website 
+            content. CSS (Cascading Style Sheets) code is for the website 
+            style. The line above tells the browser the file location and 
+            file name to find this code that you'll write/edit there.
+        -->
+
+        <link rel="icon" type="image/png" href="favicon2.png">
+        <!--
+            When you make a favicon, export/name it exactly favicon.png
+            and upload to the top level of your repo, then this line of
+            code will use it as your site icon in the browser tab.
+        -->
+
+    </head>
+
+    <body> <!--Everything to be displayed in the browser window.-->
+<h1>Black box Investigation</h1>
+<p>The mystery black box is a box with mystery things inside that can make it spit out more or less or even nothing from what you pour in. I investigated the mystery black box in a classroom setting. Our goals were to get a good grade on this project and possibly have it shown off for next year's group. Inside the mystery box is something but we don't know yet.</p>
+<img src="media/blackbox.jpg" alt="blackbox.JPG" width="400">
+<h1>What's inside the mystery black box</h1>
+<h2> Claim</h2>
+<p>The mystery black box contains internal tubes that route and store water in operate compartments inside the mystery black box.</p>
+<img src="media/mymbb.jpg" alt="hotglue.JPG" width="400">
+
+<h2>Evidence</h2>
+<p>My approach to figuring out how the mystery box was to do research and figure out a logical way for the mystery black box to work.</p>
+<p>In my initial tests I observed that the mystery back box sometimes spits out more water than was put in, it spits out less water than was put in, and it would spit out nothing after pouring in water.</p>
+<p>I designed my model by using my critical thinking. Key structures of my mystery black box were the tubes which help the water transfer throughout my box. Cups that hold the water and let it leak out. A funnel which helps the water go into the tubes without spilling. </p>
+<img src="media/me.jpg" alt="hotglue.JPG" width="400">
+
+<h2> Blackbox materials list</h2>
+<ul>
+    <li>Tubes</li>
+    <li>Tape</li>
+    <li>Scissors</li>
+    <li>Cardboard</li>
+    <li>Hot Glue</li>
+     <li>Box cutter</li>
+</ul>
+<img src="media/hotglue.jpg" alt="hotglue.JPG" width="400">
+<img src="media/workingonmbb.jpg" alt="hotglue.JPG" width="400">
+<img src="media/me3.jpg" alt="hotglue.JPG" width="400">
+
+<h2>Mystery black box table</h2>
+<table>
+<tr>
+    <th>Water Input</th>
+    <th>Water output</th>
+    <th>Water "stored"</th>
+
+</tr>
+<tr>
+    <td>1000</td>
+    <td>0</td>
+    <td>1000</td>
+       
+</tr>
+<tr>
+    <td>1000</td>
+    <td>2200</td>
+    <td>-1200</td>
+       
+
+</tr>
+</table>
+<img src="media/me1.jpg" alt="hotglue.JPG" width="400">
+<h2> Photography with professional DSLR cameras</h2>
+<p>I used the rule of thirds, farming, and different angles to compose and capture photographs of my physical model of the mystery black box building it and testing it.</p>
+<img src="media/buildingmbb.jpg" alt="hotglue.JPG" width="400">
+
+ <h2>2D design & animation in adobe photoshop</h2>
+<p>At first I started to wonder what to draw and I couldn't think of anything to draw. Until, I was aware that we were drawing a replica of our mystery black box that we made. Using the drawing tablet for the first time was weird it felt so unnatural, but over time I got used to it. When learning how to use frame-by-frame animation it was annoying because it was so time-consuming. And it took so longest to get 30 second's done.</p>
+<img src="media/diagram.gif" alt="Animated diagram of what happens inside my black box">
+
+<h2>3D Design & Animation in Autodesk Maya</h2>
+<p>Molding objects using basic and advanced object component manipulation and modeling tools, such as adding shapes, translate, connect, curve/sweep mesh, booleans, etc wasn't easy. At first Maya kept crashing for me and I couldn't understand why. Once I asked for help I understood why things wouldn't work for me before. I added customizing materials and lighting to create a realistic rendering by using materials like glass or cardboard so that my project looked more realistic. I had rigged and animated objects in my scene to bring them to life. I included hand rig/control, key framing, and camera animation. </p>
+<video controls autoplay muted loop playsinline>
+    <source src="media/animation.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+</video>
+<h2>Portrait of a Graduate reflection</h2>
+<p>One dimension of NHP's portrait of a graduate that I most demonstrated and developed during this project was being an Effective communicator. I used being an effective communicator to my advbatange by asking for help, asking around to see what other problems my teammates were having, and helping others fix mistakes.</p>
+
+<!-- Loads the 3D viewer from the web -->
+<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
+
+<!-- Your scene: drag to spin, scroll to zoom -->
+<model-viewer id="scene" src="media/model.glb"
+    alt="My 3D scene of the black box"
+    camera-controls autoplay shadow-intensity="0.6">
+</model-viewer>
+
+<!-- Pauses the animation, or plays it again -->
+<button onclick="const m = document.getElementById('scene'); m.paused ? m.play() : m.pause();">
+    Play / Pause
+</button>
+    </body>
+</html>
+
+
+
+
+
+
+

@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Butterfly+Kids&family=Edu+SA+Beginner:wght@400..700&family=Merienda:wght@300..900&family=Sirivennela&family=Srisakdi:wght@400;700&display=swap');
+/* 1. The fonts: Google Fonts → pick a heading font AND a body font → @import url('https://fonts.googleapis.com/css2?family=Butterfly+Kids&family=Edu+SA+Beginner:wght@400..700&family=Merienda:wght@300..900&family=Sirivennela&family=Srisakdi:wght@400;700&display=swap');
+ → @import.
+      Paste its @import line above (it must stay the FIRST line of the file),
+      then put each font's name in --heading-font and --body-font below. */
+
+/* 2. Your palette: replace these with your Adobe Color hex codes. */
+:root {
+    --background: #D4b3FC;   /* the page */
+    --text:       #000000;   /* writing */
+    --accent:     #6F39BF;   /* headings, links, etc. */
+
+    --heading-font: "Srisakdi", system-ui;  /* REPLACE: your heading font, from Google Fonts */
+    --body-font: "Merienda", cursive; /* your body font, from Google Fonts */
+}
+
+/* 3. Below here, use the names: no hex codes, no font names. */
+body {
+    max-width: 800px;  /* a readable line length */
+    margin: auto;      /* centred in the window */
+    padding: 20px;     /* never touching the edges */
+    background-color: var(--background);
+    color: var(--text);
+    font-family: var(--body-font);
+}
+
+h1, h2, h3, h4 {
+    color: var(--accent);
+    font-family: var(--heading-font);
+}
+
+h1 {
+    font-size: 60px;
+}
+
+h2 {
+    font-size: 40px;
+}
+
+P {
+    font-size: 22px;
+}
+
+Li {
+    font-size: 20px;
+}
+a {
+    color: var(--accent);
+}
+
+a:hover {
+    color: var(--text);  /* changes color when your pointer's over it */
+}
+
+img {
+    max-width: 100%;   /* photos shrink to fit the page */
+}
+
+/* Videos fit the page, like your images */
+video {
+    max-width: 100%;
+    border-radius: 8px;
+}
+/* The 3D viewer's size and the color behind your scene */
+model-viewer {
+    width: 100%;
+    height: 480px;
+    background-color: var(--background);
+}
